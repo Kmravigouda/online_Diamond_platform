@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shuvin Diamonds | Fine Diamond Jewelry</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="top-strip">
+        <span>Certified diamond jewelry</span>
+        <a href="#appointment">Book an appointment</a>
+        <a href="#payment">UPI + Razorpay checkout</a>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="brand" href="#" aria-label="Shuvin home">
+          <span class="brand-mark">S</span>
+          <span>
+            <strong>Shuvin</strong>
+            <small>Diamonds</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#diamonds">Diamonds</a>
+          <a href="#rings">Rings</a>
+          <a href="#necklaces">Necklaces</a>
+          <a href="#bracelets">Bracelets</a>
+          <a href="#custom">Custom</a>
+        </div>
+
+        <div class="nav-actions">
+          <label class="search-box">
+            <span>Search</span>
+            <input id="searchInput" type="search" placeholder="Search diamonds, rings..." />
+          </label>
+          <button class="cart-button" type="button" data-open-cart>
+            Cart <span id="cartCount">0</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <p class="eyebrow">Shuvin diamond sale</p>
+          <h1 id="heroTitle">Natural sparkle, modern Indian checkout.</h1>
+          <p>
+            Browse diamond rings, pendants, bracelets, and custom pieces with clear pricing,
+            inquiry-first buying, and flexible payment choices for India and international customers.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#products">Shop diamonds</a>
+            <a class="secondary-button" href="#custom">Request custom design</a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Featured diamond offer">
+          <span>Featured</span>
+          <strong>Solitaire edit</strong>
+          <p>Round, princess, oval, and emerald-cut designs ready for customization.</p>
+        </div>
+      </section>
+
+      <section class="category-band" aria-label="Jewelry categories">
+        <a href="#rings">Diamond Rings</a>
+        <a href="#necklaces">Tennis Necklaces</a>
+        <a href="#bracelets">Bracelets</a>
+        <a href="#earrings">Stud Earrings</a>
+        <a href="#custom">Custom Pendants</a>
+      </section>
+
+      <section class="section intro-grid" id="diamonds">
+        <div>
+          <p class="eyebrow">Diamond first</p>
+          <h2>Built for shoppers who want the stone to lead.</h2>
+        </div>
+        <div class="trust-grid">
+          <article>
+            <strong>Certification ready</strong>
+            <p>Room for GIA, IGI, or in-house certification details on every product.</p>
+          </article>
+          <article>
+            <strong>Easy image swaps</strong>
+            <p>Product photos are managed in one JavaScript catalog for fast updates later.</p>
+          </article>
+          <article>
+            <strong>Payment simple</strong>
+            <p>UPI for India, Razorpay for card, netbanking, wallet, and global-style checkout.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section collection-wall">
+        <div class="section-heading">
+          <p class="eyebrow">Shop by style</p>
+          <h2>Collections</h2>
+        </div>
+        <div class="collection-grid">
+          <a class="collection-tile large" href="#rings">
+            <span>Engagement Rings</span>
+          </a>
+          <a class="collection-tile" href="#necklaces">
+            <span>Diamond Chains</span>
+          </a>
+          <a class="collection-tile" href="#bracelets">
+            <span>Tennis Bracelets</span>
+          </a>
+          <a class="collection-tile" href="#earrings">
+            <span>Stud Earrings</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section product-section" id="products">
+        <div class="section-heading">
+          <p class="eyebrow">New diamond arrivals</p>
+          <h2>Ready to sell</h2>
+        </div>
+
+        <div class="filter-row" aria-label="Product filters">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="rings">Rings</button>
+          <button class="filter-button" type="button" data-filter="necklaces">Necklaces</button>
+          <button class="filter-button" type="button" data-filter="bracelets">Bracelets</button>
+          <button class="filter-button" type="button" data-filter="earrings">Earrings</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section class="section custom-section" id="custom">
+        <div>
+          <p class="eyebrow">Custom diamond work</p>
+          <h2>Design pendants, rings, and bridal sets around your budget.</h2>
+          <p>
+            Keep this section for high-value orders: name pendants, solitaire upgrades, matching bands,
+            and bespoke diamond layouts.
+          </p>
+        </div>
+        <form class="inquiry-form" id="appointment">
+          <label>
+            Name
+            <input type="text" placeholder="Customer name" />
+          </label>
+          <label>
+            Phone or WhatsApp
+            <input type="tel" placeholder="+91 98765 43210" />
+          </label>
+          <label>
+            Interested item
+            <select>
+              <option>Diamond ring</option>
+              <option>Tennis bracelet</option>
+              <option>Custom pendant</option>
+              <option>Diamond earrings</option>
+            </select>
+          </label>
+          <button class="primary-button" type="submit">Send inquiry</button>
+        </form>
+      </section>
+
+      <section class="section payment-section" id="payment">
+        <div class="section-heading">
+          <p class="eyebrow">Checkout surface</p>
+          <h2>Simple payment options</h2>
+        </div>
+        <div class="payment-grid">
+          <article class="payment-card">
+            <span>India</span>
+            <h3>UPI payment</h3>
+            <p>Show your UPI ID or QR code after order confirmation. Best for Indian customers.</p>
+            <label>
+              UPI ID
+              <input type="text" value="shuvin@upi" />
+            </label>
+          </article>
+          <article class="payment-card">
+            <span>All regions</span>
+            <h3>Razorpay checkout</h3>
+            <p>Connect Razorpay later for cards, UPI, netbanking, wallets, and international cards.</p>
+            <button class="secondary-button" type="button" id="razorpayDemo">Preview Razorpay flow</button>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping cart">
+      <div class="cart-header">
+        <strong>Your Cart</strong>
+        <button type="button" data-close-cart aria-label="Close cart">Close</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">₹0</strong>
+      </div>
+      <div class="checkout-box">
+        <label>
+          Region
+          <select id="regionSelect">
+            <option value="india">India - UPI</option>
+            <option value="global">All regions - Razorpay</option>
+          </select>
+        </label>
+        <button class="primary-button" type="button" id="checkoutButton">Continue payment</button>
+        <p id="checkoutMessage">Choose products to start checkout.</p>
+      </div>
+    </aside>
+
+    <div class="drawer-backdrop" data-close-cart></div>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Shuvin Diamonds</strong>
+        <p>Diamond jewelry storefront template with flexible catalog images.</p>
+      </div>
+      <div>
+        <a href="#diamonds">Diamonds</a>
+        <a href="#payment">Payments</a>
+        <a href="#appointment">Appointment</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
